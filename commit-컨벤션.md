@@ -19,3 +19,27 @@
 * description : 코드 변경에 대한 간략한 요약
 * body(optional) : 변경 사항에 대한 자세한 설명
 * footer(optional) : 이슈 번호 또는 REAKING CHANGE
+
+
+
+```
+형식
+
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
+
+``` 
+예시
+
+<feat>[홈 화면]: 홈 화면에서 스텝 바로가기 기능을 추가합니다.
+
+홈 화면에서 스텝 바로가기 기능을 추가합니다.
+~~~
+
+#1 
+```
